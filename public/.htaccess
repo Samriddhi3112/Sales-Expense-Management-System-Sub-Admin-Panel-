@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteBase /Sales_Expenses/subAdmin/
+RewriteRule ^index\.html$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /Sales_Expenses/subAdmin/index.html [L]

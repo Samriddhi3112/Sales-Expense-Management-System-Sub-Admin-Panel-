@@ -1,0 +1,852 @@
+@charset "utf-8";
+
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css");
+
+body {
+  margin: 0;
+  /* padding: 10px; */
+  /* font-family: 'GeneralSans-Regular' !important; */
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  font-size: 14px;
+  color: #3a3a3a;
+  font-weight: 400;
+  position: relative;
+  width: 98%;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+.clearfix {
+  zoom: 1;
+}
+
+.clearfix:before,
+.clearfix:after {
+  display: table;
+  content: "";
+  line-height: 0;
+}
+
+.clearfix:after {
+  clear: both;
+}
+
+.clr,
+.clear {
+  clear: both;
+}
+
+header,
+footer,
+aside,
+article,
+section,
+nav,
+figure {
+  position: relative;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+li,
+ol {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  outline: none !important;
+  cursor: pointer;
+}
+
+a:hover,
+a:focus {
+  text-decoration: none !important;
+  outline: none;
+}
+
+img {
+  border: 0;
+  outline: none;
+  max-width: 96%;
+}
+
+input[type="text"],
+input[type="password"],
+select,
+textarea,
+input[type="button"] {
+  max-width: 100%;
+}
+
+table {
+  width: 100%;
+}
+p {
+  margin: 0;
+  padding: 0;
+}
+.fltL {
+  float: left;
+}
+.fltR {
+  float: right !important;
+}
+.padding_none {
+  padding: 0 !important;
+}
+.border_none {
+  border: none !important;
+}
+.navbar-toggle {
+  background-color: #fff !important;
+}
+.icon-bar {
+  background-color: #000 !important;
+}
+.p_right0 {
+  padding-right: 0px !important;
+}
+.p_left0 {
+  padding-left: 0px !important;
+}
+.margin0 {
+  margin: 0 !important;
+}
+input[type="date"].form-control {
+  text-transform: uppercase !important;
+}
+select {
+  cursor: pointer;
+  outline: 0;
+}
+
+.Button {
+  border: none;
+  padding: 10px 25px;
+  text-align: center;
+  transition: 0.5s all ease-in-out;
+  font-weight: 700;
+  position: relative;
+  font-size: 15px;
+  color: #fff;
+  text-transform: capitalize;
+  border-radius: 5px;
+  outline: 0 !important;
+  box-shadow: none;
+  background: #8327f8;
+}
+.Button.Outline {
+  color: #264fb7;
+  background: transparent !important;
+  border: 1px solid #264fb7;
+  margin: 20px 0px;
+}
+.Button:hover {
+  background: #000;
+  color: #fff;
+}
+.Button-Canvas {
+  border: none;
+  padding: 10px 25px;
+  text-align: center;
+  transition: 0.5s all ease-in-out;
+  font-weight: 700;
+  position: relative;
+  font-size: 15px;
+  color: #fff;
+  text-transform: capitalize;
+  border-radius: 5px;
+  outline: 0 !important;
+  box-shadow: none;
+  background: #264fb7;
+}
+.Button-Canvas.Outline {
+  color: #264fb7;
+  background: transparent !important;
+  border: 1px solid #264fb7;
+  margin: 20px 0px;
+}
+.Button-Canvas:hover {
+  background: #264fb7;
+  color: #fff;
+}
+.Button.Outline:hover {
+  background: transparent;
+  color: #264fb7;
+}
+.Button.Cancel {
+  background: #b1b1b1;
+  color: #000;
+  margin: 0 0 0 0;
+  padding: 10px 16px;
+}
+.Button.Back {
+  background: #fff;
+  color: #000!important;
+  margin: 0 0 0 0;
+  padding: 10px 16px;
+}
+.Button.Reject {
+  background-color: #fc2e5a;
+}
+.Icon .Icon-logo {
+  height: 18px;
+  padding-right: 5px;
+}
+.Order {
+  margin: 10px 0px 20px 0px;
+}
+.Button-Order {
+  margin-right: 10px;
+  border: 1px solid #e8eaf0;
+  padding: 10px 25px;
+  text-align: center;
+  transition: 0.5s all ease-in-out;
+  font-weight: 700;
+  position: relative;
+  font-size: 15px;
+  color: #000;
+  text-transform: capitalize;
+  border-radius: 5px;
+  outline: 0 !important;
+  box-shadow: none;
+  background: #fff;
+}
+.Button-Order.Outline {
+  color: #264fb7;
+  background: transparent !important;
+  border: 1px solid #264fb7;
+  margin: 20px 0px;
+}
+.Button-Order:hover {
+  background: #00bdf2;
+  color: #fff;
+}
+.Button-Order-Active {
+  border: none;
+  padding: 10px 25px;
+  text-align: center;
+  transition: 0.5s all ease-in-out;
+  font-weight: 700;
+  position: relative;
+  font-size: 15px;
+  color: #fff;
+  text-transform: capitalize;
+  border-radius: 5px;
+  outline: 0 !important;
+  box-shadow: none;
+  background: #00bdf2;
+}
+.CheckBox {
+  display: inline-block;
+  position: relative;
+  padding-left: 33px;
+  cursor: pointer;
+  font-size: 14px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  font-weight: 600;
+  color: #2d2d2d;
+  margin: 0;
+  min-height: 20px;
+}
+.CheckBox input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+.CheckBox .checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 20px;
+  width: 24px;
+  background-color: transparent;
+  border: 1px solid #6495ed;
+  border-radius: 2px;
+}
+.CheckBox:hover input ~ .checkmark {
+  background-color: #6495ed;
+  border-color: #6495ed;
+}
+.CheckBox input:checked ~ .checkmark {
+  background-color: #6495ed;
+}
+.CheckBox .checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+  left: 8px;
+  top: 2px;
+  width: 5px;
+  height: 11px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.CheckBox input:checked ~ .checkmark:after {
+  display: block;
+}
+
+.Radio {
+  display: block;
+  position: relative;
+  padding-left: 35px;
+  cursor: pointer;
+  font-size: 22px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  margin: 0 !important;
+}
+.Radio input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+.Radio .checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 18px;
+  width: 18px;
+  background-color: #fff;
+  border-radius: 50%;
+  border: 1px solid #6495ed;
+}
+.Radio:hover input ~ .checkmark {
+  border-color: #6495ed;
+  background-color: #6495ed;
+}
+.Radio input:checked ~ .checkmark {
+  border-color: #6495ed;
+  background-color: #fff;
+}
+.Radio .checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+.Radio input:checked ~ .checkmark:after {
+  display: block;
+}
+.Radio .checkmark:after {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #6495ed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  margin: auto;
+}
+
+.Switch {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  margin: 0;
+  padding: 2px 0 3px 50px;
+  font-weight: 400;
+  font-size: 12px;
+  color: #646467;
+}
+.Switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+.Switch .slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #fff;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+  height: 21px;
+  border-radius: 50px;
+  width: 40px;
+  border: 1px solid #6495ed;
+  min-width: auto;
+}
+.Switch .slider:before {
+  position: absolute;
+  content: "";
+  height: 13px;
+  width: 13px;
+  left: 3px;
+  bottom: 0;
+  top: 0;
+  background: #6495ed;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+  border-radius: 50%;
+  margin: auto;
+}
+.Switch input:checked + .slider {
+  background: #6495ed;
+}
+.Switch input:checked + .slider:before {
+  -webkit-transform: translateX(19px);
+  transform: translateX(19px);
+  background: #fff;
+}
+
+/* .LoginArea{min-height:100vh;background: #6495ED;display:flex;align-items:center;justify-content:center; margin: -10px;} */
+.LoginArea{min-height:100vh;display:flex;align-items:center;justify-content: space-between; margin: -10px;overflow: hidden;}
+.LoginArea .LoginBox{display:flex;width:80%;box-shadow: 0 10px 30px #1e3e6a;align-items:center}
+/* .LoginArea .LoginBox{display:flex;width:100%;align-items:center} */
+
+/* .LoginArea{min-height:100vh;background: #6495ED;display:flex;align-items:center;justify-content:center; margin: -10px;} */
+.LoginArea .LoginBox .seller-image-container {
+  max-height: 100vh;
+}
+.LoginArea .LoginBox .LoginLeft {
+  background-color: #fff;
+  width: 50%;
+  padding: 100px 50px;
+  overflow: hidden;
+}
+.LoginArea .LoginBox .LoginLeft h2 {
+  margin: 0 0 15px 0;
+  text-align: left;
+  color: #000;
+  letter-spacing: 1px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 26px;
+  letter-spacing: -0.02em;
+  font-family: "GeneralSans-Regular";
+}
+.LoginArea .LoginBox .LoginLeft .signup-login-container {
+  padding-top: 15px;
+  text-align: center;
+  font-family: "GeneralSans-Regular";
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+  color: #000;
+}
+.LoginArea .LoginBox .LoginLeft .signup-login-container .signup-login {
+  font-weight: 600;
+  color: #264fb7;
+}
+
+.LoginArea .LoginBox .LoginLeft h2 span {
+  color: #000;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: -0.02em;
+}
+.LoginArea .LoginBox .LoginLeft h3 {
+  text-align: right;
+  margin: 0 0 20px 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+.LoginArea .LoginBox .LoginLeft h3 span {
+  color: #d6161b;
+  border-bottom: 2px solid #d6161b;
+  padding: 0 0 6px 0;
+  display: inline-block;
+}
+.LoginArea .LoginBox .LoginLeft h6 {
+  font-family: "GeneralSans-Regular";
+  text-align: left;
+  margin: 0 0 15px 0;
+  font-size: 15px;
+  font-weight: 400;
+  color: #000;
+  line-height: 23px;
+}
+.LoginArea .LoginBox .LoginLeft .form-group {
+  position: relative;
+  margin: 0 0 15px 0;
+}
+.LoginArea .LoginBox .LoginLeft .form-group label {
+  font-weight: 600;
+  color: #17222c;
+  font-size: 14px;
+  display: block;
+}
+.LoginArea .LoginBox .LoginLeft .form-group label sup {
+  color: #cc0909;
+  font-size: 18px;
+  top: -2px;
+}
+.LoginArea .LoginBox .LoginLeft .form-group .form-control {
+  box-shadow: none;
+  border: 1px solid #d7e2ff;
+  border-radius: 4px;
+  height: 40px;
+  padding: 0 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.LoginArea .LoginBox .LoginLeft .form-group .select {
+  padding: 10px;
+}
+.LoginArea .LoginBox .LoginLeft .form-group .select-one {
+  padding: 15px;
+}
+.LoginArea .LoginBox .LoginLeft .form-group .form-control {
+  color: #000;
+}
+.LoginArea .LoginBox .LoginLeft .form-group .Icon {
+  width: 34px;
+  height: 34px;
+  text-align: center;
+  line-height: 34px;
+  border-radius: 4px;
+  position: absolute;
+  left: 3px;
+  z-index: 100;
+  top: 3px;
+  color: #000;
+}
+.LoginArea .LoginBox .LoginLeft .form-group .OTPBox {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 10px 0;
+}
+.LoginArea .LoginBox .LoginLeft .form-group .OTPBox .form-control {
+  padding: 0;
+  text-align: center;
+  width: 70px;
+  height: 65px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #000;
+  line-height: 30px;
+}
+.LoginArea .LoginBox .LoginLeft .Checkboxs {
+  margin: 0 0 20px 0;
+}
+.LoginArea .LoginBox .LoginLeft .Checkboxs a {
+  color: #525252;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: capitalize;
+  letter-spacing: 0;
+  float: right;
+}
+.LoginArea .LoginBox .LoginLeft .Checkboxs a:hover {
+  color: #1e3e6a;
+}
+.LoginArea .LoginBox .LoginLeft .Button {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  width: 100%;
+  margin-top: 13px;
+}
+/* .LoginArea .LoginBox .LoginLeft .Button :hover{
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    width: 100%;
+    margin-top: 13px;
+    background-color: #8327f8;
+  } */
+.LoginArea .LoginBox .LoginLeft .Icon {
+  width: 49px;
+  height: 49px;
+  color: #fff;
+  display: block;
+  margin: 0px auto 15px;
+  text-align: center;
+  line-height: 49px;
+  font-size: 20px;
+  border-radius: 50%;
+}
+.LoginArea .LoginBox .LoginRight {
+  background-color: transparent;
+  width: 70%;
+  height: 102vh;
+}
+.LoginArea .LoginBox .LoginRight figure {
+  width: 250px;
+  padding: 20px;
+}
+.LoginArea .LoginBox .LoginRight h2 {
+  color: #fff;
+}
+.LoginArea .LoginBox .LoginRight p {
+  color: #fff;
+  font-size: 16px;
+}
+.LoginArea .LoginBox .LoginRight h5 {
+  text-align: center;
+  margin: 0 0 10px;
+  font-size: 25px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 38px;
+}
+.LoginArea .LoginBox .LoginRight h5 span {
+  display: block;
+  color: #ffffff;
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+.LoginArea .LoginBox .LoginRight h6 {
+  text-align: center;
+  font-size: 14px;
+  color: #000;
+  font-weight: 600;
+  line-height: 19px;
+}
+.LoginArea .LoginBox .LoginLeft .form-group .icon {
+  position: absolute;
+  top: 33px;
+  right: 10px;
+  font-size: 16px;
+}
+.LoginArea .LoginBox .LoginLeft .form-group .icon-logo {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 16px;
+}
+.LoginArea .LoginBox .LoginLeft {
+  background: #fff;
+}
+.LoginArea .LoginBox .LoginLeft .LoginLogo {
+  text-align: center;
+}
+.LoginArea .LoginBox .LoginLeft .LoginLogo .logo {
+  height: 150px;
+}
+.LoginArea .LoginBox .LoginLeft ::placeholder {
+  color: #000;
+}
+.LoginArea {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: -10px;
+  overflow: hidden;
+}
+/* .LoginArea .LoginBox{display:flex;width:80%;box-shadow: 0 10px 30px #1e3e6a;align-items:center} */
+.LoginArea .LoginBox {
+  display: flex;
+  width: 100%;
+  align-items: center;
+}
+/* .LoginArea .LoginBox .seller-image-container{max-height: 100vh;} */
+.LoginArea .LoginBox .LoginLeft {
+  background-color: #fff;
+  width: 43%;
+  padding: 30px;
+}
+.LoginArea .LoginBox .LoginLeft h2 {
+  margin: 0 0 15px 0;
+  text-align: left;
+  color: #000;
+  letter-spacing: 1px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 26px;
+  letter-spacing: -0.02em;
+  font-family: "GeneralSans-Regular";
+}
+.LoginArea .LoginBox .LoginLeft .signup-login-container {
+  padding-top: 15px;
+  text-align: center;
+  font-family: "GeneralSans-Regular";
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+  color: #000;
+}
+.LoginArea .LoginBox .LoginLeft .signup-login-container .signup-login {
+  font-weight: 600;
+  color: #264fb7;
+}
+
+.LoginArea .LoginBox .verification-container {
+  text-align: center;
+  width: 70%;
+}
+.LoginArea .LoginBox .verification-container .verification-box h2 {
+  color: #000;
+  letter-spacing: -0.02em;
+  text-align: center;
+  font-family: "GeneralSans-Regular";
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 56.7px;
+}
+.LoginArea .LoginBox .verification-container .verification-box h2 span {
+  color: #000;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+.LoginArea .LoginBox .verification-container .verification-box h3 {
+  color: #000;
+  font-family: "GeneralSans-Regular";
+  padding-bottom: 5px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 26px;
+  text-align: center;
+}
+.LoginArea .LoginBox .verification-container .verification-box p {
+  text-align: center;
+  font-family: "GeneralSans-Regular";
+  color: #000;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 26px;
+  text-align: center;
+  padding-bottom: 20px;
+}
+.LoginArea .LoginBox .verification-container .verification-box h6 {
+  font-family: "GeneralSans-Regular";
+  text-align: center;
+  margin: 0 0 15px 0;
+  font-size: 15px;
+  font-weight: 400;
+  color: #000;
+  line-height: 23px;
+}
+.LoginArea .LoginBox .verification-container .verification-box .Button {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.LoginArea .LoginBox .verification-container .verification-box {
+  margin: 0px 100px;
+  padding: 0px 40px 0px 40px;
+  background: #fafafa;
+  box-shadow: 0px 0px 94px 0px #0000001a;
+  border-radius: 10px;
+}
+.LoginArea
+  .LoginBox
+  .verification-container
+  .verification-box
+  .LoginPlultryfyLogo {
+  text-align: center;
+}
+.LoginArea
+  .LoginBox
+  .verification-container
+  .LoginPlultryfyLogo
+  .PlultryfyLogoTwo {
+  padding-bottom: 5px;
+  width: 40%;
+}
+.LoginArea
+  .LoginBox
+  .verification-container
+  .verification-box
+  .verification-rejected-icon {
+  padding: 25px 0px 0px 0px;
+}
+.LoginArea
+  .LoginBox
+  .verification-container
+  .verification-box
+  .signup-login-container {
+  padding-top: 15px;
+  text-align: center;
+  font-family: "GeneralSans-Regular";
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+  color: #000;
+}
+.LoginArea
+  .LoginBox
+  .verification-container
+  .verification-box
+  .signup-login-container
+  .signup-login {
+  font-weight: 600;
+  color: #264fb7;
+}
+
+.form-group .assign {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+  letter-spacing: -0.02em;
+  color: #1c191a;
+  padding: 10px 0px;
+}
+
+.SuccessArea {
+  background: rgb(35 109 147 / 20%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0;
+}
+.SuccessArea .SuccessBox {
+  background-color: #fff;
+  min-width: 525px;
+  text-align: center;
+  padding: 60px 50px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px #1e3e6a;
+}
+.SuccessArea .SuccessBox span {
+  width: 100px;
+  display: block;
+  margin: 0 auto 10px;
+}
+.SuccessArea .SuccessBox h3 {
+  font-size: 36px;
+  font-weight: 800;
+  margin: 0 0 10px 0;
+  color: #000;
+}
+.SuccessArea .SuccessBox p {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+}
+.SuccessArea .SuccessBox a {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  background: #8327f8;
+}
